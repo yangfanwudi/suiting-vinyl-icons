@@ -7,7 +7,7 @@
 - **主色规范**：黑胶炭黑 `#14181B` · 羊皮纸 `#E4D9C7` · 米白 `#F6EFE2` · 黑胶红 `#D62828`
 - **网格规范**：统一 `24×24` 网格、`2px` 圆端圆角描边
 
-![图标组件总览](./previews/icon-components.png)
+![图标组件总览](https://cdn.jsdelivr.net/gh/yangfanwudi/suiting-vinyl-icons@3da84b263cc77ced4c28ff51520660fd5a7c2d59/previews/icon-components.png)
 
 ## 在线可玩内容（`index.html`）
 
@@ -35,13 +35,13 @@
 
 ## 界面原型截图
 
-![歌词与列表展开态](./previews/player-expanded.png)
-![歌词与列表隐藏态](./previews/player-collapsed.png)
+![歌词与列表展开态](https://cdn.jsdelivr.net/gh/yangfanwudi/suiting-vinyl-icons@3da84b263cc77ced4c28ff51520660fd5a7c2d59/previews/player-expanded.png)
+![歌词与列表隐藏态](https://cdn.jsdelivr.net/gh/yangfanwudi/suiting-vinyl-icons@3da84b263cc77ced4c28ff51520660fd5a7c2d59/previews/player-collapsed.png)
 
 <details>
 <summary>查看图标看板海报（Vinylist 终稿）</summary>
 
-![图标看板海报](./previews/showcase-board.png)
+![图标看板海报](https://cdn.jsdelivr.net/gh/yangfanwudi/suiting-vinyl-icons@3da84b263cc77ced4c28ff51520660fd5a7c2d59/previews/showcase-board.png)
 
 </details>
 
