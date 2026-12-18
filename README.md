@@ -2,7 +2,8 @@
 
 围绕实体黑胶唱片机质感绘制的 **10 枚播放器核心图标（共 21 个状态 SVG）** 与可直接交互的网页端黑胶播放台。
 
-- **在线交互预览**：[`https://yangfanwudi.github.io/suiting-vinyl-icons/`](https://yangfanwudi.github.io/suiting-vinyl-icons/)
+- **在线交互预览**：[`https://hub.vocabfan.online/suiting-vinyl-icons/`](https://hub.vocabfan.online/suiting-vinyl-icons/)
+- **Agent Skill 工作流**：[SKILL.md](./SKILL.md)
 - **主色规范**：黑胶炭黑 `#14181B` · 羊皮纸 `#E4D9C7` · 米白 `#F6EFE2` · 黑胶红 `#D62828`
 - **网格规范**：统一 `24×24` 网格、`2px` 圆端圆角描边
 
@@ -48,11 +49,25 @@
 
 ```text
 suiting-vinyl-icons/
+├── SKILL.md        # Agent Skill：工作流、间距规范与禁忌
+├── references/     # 设计规范、Figma/HTML 踩坑与开源发布清单
 ├── index.html      # 可交互 HTML 展示与 SVG 下载页（可直接 GitHub Pages 托管）
 ├── icons/          # 21 个纯净 24×24 状态 SVG
 ├── assets/         # 透明黑胶唱片与金属唱臂主视觉 PNG
 └── previews/       # 组件总览、看板海报与展开/隐藏态 1:1 渲染图
 ```
+
+## 设计参考文档（Agent Skill）
+
+除了可交互 Demo，本仓库同时收录了从项目中沉淀的完整设计参考包：
+
+- [SKILL.md](./SKILL.md)：适用场景、推荐工作流与必须遵守的禁忌
+- [references/design-tokens.md](./references/design-tokens.md)：色板、字阶与去 AI 味排版规则
+- [references/figma-pitfalls.md](./references/figma-pitfalls.md)：Figma 组件、原型与动效踩坑
+- [references/html-pitfalls.md](./references/html-pitfalls.md)：HTML 交互复刻与贴边投影要点
+- [references/share-checklist.md](./references/share-checklist.md)：GitHub Pages 发布与分享清单
+
+把本仓库复制到 skills 目录并命名为 `vinyl-music-player-ui`（保留根 `SKILL.md`）即可作为 Agent Skill 使用。
 
 ## 开源协议
 
